@@ -28,6 +28,9 @@ YouTube URL → Video ID Extraction → Transcript Extraction → Gemini LLM →
 
 A recorded demonstration showcasing the working application is provided below.
 
+https://github.com/user-attachments/assets/2fea46b8-014d-44ca-844f-6c872fbef6c4
+https://github.com/user-attachments/assets/887adaa8-ccd5-402b-88f5-2ee8dcad3fd4
+
 ## 💻 Installation and Setup
 
 ```bash
